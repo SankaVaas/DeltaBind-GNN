@@ -31,7 +31,11 @@ import re
 import pandas as pd
 from rdkit import Chem
 
-# The core 8 targets from the Schindler et al. RBFE benchmark
+# The core 8 targets from the Schindler et al. RBFE benchmark (plus the two
+# alternative-structure variants that ship in the same repo). Other folders
+# (fragments, misc, gpcrs, scatterplot_data, jacs_set, bayer_macrocycles,
+# etc.) are supplementary data with a different file layout — not missing
+# data, just out of scope for this project — so they're skipped.
 CORE_TARGETS = {
     "cdk8", "cmet", "eg5", "eg5_alternativeloop",
     "hif2a", "hif2a-jmc2023", "pfkfb3", "shp2", "syk", "tnks2",
